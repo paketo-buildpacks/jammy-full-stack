@@ -249,6 +249,7 @@ platforms = ["linux/amd64", "linux/arm64"]
     libarchive-extract-perl \
     libargon2-0 \
     libatm1 \
+    libatomic1 \
     libaudiofile1 \
     libavcodec58 \
     libbabeltrace1 \
